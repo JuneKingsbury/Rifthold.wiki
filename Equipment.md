@@ -87,7 +87,7 @@ Click the ♻ icon on equipment in inventory to salvage it, recovering 50% of th
 
 Use "Auto-equip Best" to quickly gear up a colonist with the best available items from storage.
 
-#### Example: Adding a New Item
+### Example: Adding a New Item
 
 ```javascript
 // In ARMORS:
@@ -100,7 +100,7 @@ vampiric_blade: { name: 'Vampiric Blade', damage: 16, hpOnKill: 10, critChance: 
 scholars_quill: { name: "Scholar's Quill", researchSpeed: 1.5, tomeStudySpeed: 1.3 },
 ```
 
-#### Example: Adding a New Pedestal Effect (Area-of-Effect)
+### Example: Adding a New Pedestal Effect (Area-of-Effect)
 
 Pedestal effects apply when an artifact is placed on a mana pedestal. They affect colonists or tiles within their radius each tick. Here's how to add a hypothetical `cropGrowthMult` effect that speeds up crop growth for nearby farm tiles:
 
